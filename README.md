@@ -44,7 +44,7 @@ I enjoy combining biological knowledge with computational approaches to investig
 
 ### Undergraduate Thesis
 
-**Redefining GOLT1B: A Dual-Pass SNARE-Like Protein with a Kingdom-Specific Q/R Transition and Structural Basis for IFITM3 Interaction**
+**Redefining GOLT1B: Kingdom-Specific SNARE Mimicry as a Candidate Structural Basis for IFITM3 Interaction**
 
 My undergraduate research focused on the **sequence, evolutionary, structural, and functional characterization of GOLT1B**, combining comparative sequence analysis, phylogenetics, domain analysis, membrane topology prediction, subcellular localization prediction, and protein structure modeling.
 
